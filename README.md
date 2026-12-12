@@ -10,7 +10,7 @@
   <a href="https://github.com/Unclecheng-li/poc-lab/stargazers"><img src="https://img.shields.io/github/stars/Unclecheng-li/poc-lab?style=social" alt="Stars"></a>
   <a href="https://github.com/Unclecheng-li/poc-lab/forks"><img src="https://img.shields.io/github/forks/Unclecheng-li/poc-lab?style=social" alt="Forks"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/Unclecheng-li/poc-lab?color=blue" alt="License"></a>
-  <img src="https://img.shields.io/badge/PoCs-46-2ea44f" alt="PoCs">
+  <img src="https://img.shields.io/badge/PoCs-49-2ea44f" alt="PoCs">
   <img src="https://img.shields.io/badge/Linux%20Kernel-LPE%20Series-CC0000" alt="Linux Kernel LPE Series">
 </p>
 
@@ -47,7 +47,7 @@ poc-lab/
 │   └── 2026-09 后新增           # Infinity Core (6) / usb2shell
 ├── Web Applications/            # Web 面板 / CMS / 应用 / PHP 运行时 (5)
 ├── Databases/                   # 数据库 / KV 存储 (2)
-├── Web Servers & Protocols/     # Web 服务器与网络协议 (5)
+├── Web Servers & Protocols/     # Web 服务器与网络协议 (8)
 ├── Browsers/                    # Chrome / Firefox 浏览器 (2)
 ├── AI Infrastructure/           # AI 基础设施 (3)
 ├── Desktop & Client Apps/       # 桌面 / 客户端应用与媒体库 (2)
@@ -67,7 +67,7 @@ poc-lab/
 | [`Linux Kernel/`](./Linux%20Kernel/README.md) | 20 | 脏牛系页缓存污染提权（CopyFail / Dirty Frag / DirtyCBC / DirtyDecrypt / Fragnesia / act_pedit）、独立 LPE / 堆利用（Slab Cross-Cache / PinTheft / GhostLock / CIFSwitch / SSH Keysign）、KVM 逃逸（Januscape / Zapscape）、2026-09 后新增（Infinity Core 六连 LPE / usb2shell） |
 | [`Web Applications/`](./Web%20Applications/README.md) | 5 | cPanel2Shell / Nezha Monitoring / wp2shell（WordPress）/ php2shell（PHP 运行时）/ vBulletin2Shell |
 | [`Databases/`](./Databases/README.md) | 2 | Redis RESTORE RCE / Valkey RESP DoS |
-| [`Web Servers & Protocols/`](./Web%20Servers%20%26%20Protocols/README.md) | 5 | NGINX Rift / HTTP2 Bomb / NGINX2Root / Apache HTTP2 RCE / OpenSSH SSHole |
+| [`Web Servers & Protocols/`](./Web%20Servers%20%26%20Protocols/README.md) | 8 | NGINX Rift / HTTP2 Bomb / NGINX2Root / Apache HTTP2 RCE / OpenSSH SSHole / 微软 IIS 三连（NemesIIS / IIS 访问绕过 / IIS2Bleed） |
 | [`Browsers/`](./Browsers/README.md) | 2 | Chrome CSSFontFeatureValuesMap UAF / Firefox IonStack JIT |
 | [`AI Infrastructure/`](./AI%20Infrastructure/README.md) | 3 | LiteLLM 授权链提权 / LiteLLM 未认证文件读取 / Flowise 沙箱逃逸 RCE |
 | [`Desktop & Client Apps/`](./Desktop%20%26%20Client%20Apps/README.md) | 2 | Notepad++ RCE / PixelSmash（FFmpeg MagicYUV） |

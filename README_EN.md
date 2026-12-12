@@ -10,7 +10,7 @@
   <a href="https://github.com/Unclecheng-li/poc-lab/stargazers"><img src="https://img.shields.io/github/stars/Unclecheng-li/poc-lab?style=social" alt="Stars"></a>
   <a href="https://github.com/Unclecheng-li/poc-lab/forks"><img src="https://img.shields.io/github/forks/Unclecheng-li/poc-lab?style=social" alt="Forks"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/Unclecheng-li/poc-lab?color=blue" alt="License"></a>
-  <img src="https://img.shields.io/badge/PoCs-46-2ea44f" alt="PoCs">
+  <img src="https://img.shields.io/badge/PoCs-49-2ea44f" alt="PoCs">
   <img src="https://img.shields.io/badge/Linux%20Kernel-LPE%20Series-CC0000" alt="Linux Kernel LPE Series">
 </p>
 
@@ -47,7 +47,7 @@ poc-lab/
 │   └── Added after 2026-09      # Infinity Core (6) / usb2shell
 ├── Web Applications/            # Web panels / CMS / apps / PHP runtime (5)
 ├── Databases/                   # Databases / KV stores (2)
-├── Web Servers & Protocols/     # Web servers & network protocols (5)
+├── Web Servers & Protocols/     # Web servers & network protocols (8)
 ├── Browsers/                    # Chrome / Firefox browsers (2)
 ├── AI Infrastructure/           # AI infrastructure (3)
 ├── Desktop & Client Apps/       # Desktop / client apps & media libs (2)
@@ -67,7 +67,7 @@ poc-lab/
 | [`Linux Kernel/`](./Linux%20Kernel/README.md) | 20 | Dirty-style page-cache LPE (CopyFail / Dirty Frag / DirtyCBC / DirtyDecrypt / Fragnesia / act_pedit), standalone LPE / heap (Slab Cross-Cache / PinTheft / GhostLock / CIFSwitch / SSH Keysign), KVM escapes (Januscape / Zapscape), added after 2026-09 (Infinity Core six LPEs / usb2shell) |
 | [`Web Applications/`](./Web%20Applications/README.md) | 5 | cPanel2Shell / Nezha Monitoring / wp2shell (WordPress) / php2shell (PHP runtime) / vBulletin2Shell |
 | [`Databases/`](./Databases/README.md) | 2 | Redis RESTORE RCE / Valkey RESP DoS |
-| [`Web Servers & Protocols/`](./Web%20Servers%20%26%20Protocols/README.md) | 5 | NGINX Rift / HTTP2 Bomb / NGINX2Root / Apache HTTP2 RCE / OpenSSH SSHole |
+| [`Web Servers & Protocols/`](./Web%20Servers%20%26%20Protocols/README.md) | 8 | NGINX Rift / HTTP2 Bomb / NGINX2Root / Apache HTTP2 RCE / OpenSSH SSHole / Microsoft IIS trio (NemesIIS / Access Bypass / IIS2Bleed) |
 | [`Browsers/`](./Browsers/README.md) | 2 | Chrome CSSFontFeatureValuesMap UAF / Firefox IonStack JIT |
 | [`AI Infrastructure/`](./AI%20Infrastructure/README.md) | 3 | LiteLLM priv-esc chain / LiteLLM unauth file read / Flowise sandbox escape RCE |
 | [`Desktop & Client Apps/`](./Desktop%20%26%20Client%20Apps/README.md) | 2 | Notepad++ RCE / PixelSmash (FFmpeg MagicYUV) |
