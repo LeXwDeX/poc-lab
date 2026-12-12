@@ -14,6 +14,7 @@
 | [QVD-2026-52646 DeepSeek Harness Chained Sandbox Escape RCE](QVD-2026-52646%20DeepSeek%20Harness%20Chained%20Sandbox%20Escape%20RCE/README.md) | 链式沙箱逃逸 → RCE | exec 逃逸后 `subprocess.spawn()` 起无约束宿主进程 | CVSS 10.0 | `poc-v4b-exec-escape-to-rce.ts` |
 | [QVD-2026-57410 DeepSeek Harness Host Header Unauth RCE](QVD-2026-57410%20DeepSeek%20Harness%20Host%20Header%20Unauth%20RCE/README.md) | 未授权 RCE（Host 头伪造） | 管理 RPC 信任 `Host: localhost` 字面量、无真实 remoteAddress 校验/无鉴权 | CVSS 9.8 | `dsh2shell.py` |
 | [macOS_DSH_LPE](macOS_DSH_LPE/README.md) | macOS 本地提权 (LPE) | DesktopServicesHelper chown 原语 + `auth.db` 劫持 | 高危（无 CVE） | `lpe.sh` |
+| [CVE-2026-82033 DeepSeek Harness Unauth RPC LPE](CVE-2026-82033%20DeepSeek%20Harness%20Unauth%20RPC%20LPE/README.md) | Web RPC 控制平面缺失认证 → 本地提权 | 任何本地进程无凭据调 `session.create` / `session.prompt` 驱动 Agent bash 执行任意命令（< 0.1.2-alpha.2，含 commit 3e24087） | CVSS 8.4 / 8.6 | `exploit.py` |
 
 ## 时间线速览
 
@@ -21,6 +22,7 @@
 - **2026-08-13 前后** — DeepSeek Harness 开源。
 - **披露首日（约 2026-08-13）** — 奇安信 CERT 一口气披露 4 个 QVD：`52631` / `52632` / `52644` / `52646`。
 - **2026-08-24** — 第 5 个 QVD `57410`（CVSS 9.8 未授权 RCE）披露。
+- **2026-11-04** — 首个正式 CVE `CVE-2026-82033`（Web RPC 控制平面缺失认证，CVSS 8.4）披露，修复于 `dsh-v0.1.2-alpha.2`。
 
 ## 利用链递进关系
 
@@ -41,6 +43,7 @@ VM 沙箱逃逸 (52644, 高危)          ← 动态插件把宿主 exec 透传�
 - `QVD-2026-52631 / 52632 / 52644 / 52646`：<https://github.com/zzszmyf/dsh-security-pocs>（`.ts`，需 DSH 源码 checkout + Node ≥ 22.3 + pnpm + `tsx`）。
 - `QVD-2026-57410`：<https://github.com/ChaoMixian/dsh2shell>（Python3 标准库，`dsh2shell.py` 独立可用）。
 - `macOS_DSH_LPE`：<https://github.com/Lyutoon/macOS_DSH_LPE>（`lpe.sh` 自包含）。
+- `CVE-2026-82033`：本仓库 `exploit/exploit.py`（基于公开 RPC 方法 `session.create` / `session.prompt` / `session.history` 编写）。权威来源：<https://nvd.nist.gov/vuln/detail/CVE-2026-82033>、<https://github.com/advisories/GHSA-h3m7-c9pq-7995>。
 
 ## 免责声明
 

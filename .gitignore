@@ -1,4 +1,5 @@
 .workbuddy/
+_tmp_new/
 
 # Python
 __pycache__/

@@ -32,6 +32,21 @@
 | [CVE-2026-53359 Januscape](CVE-2026-53359%20Januscape/README.md) | KVM/x86 shadow MMU：影子页复用只比 gfn 不比 role → UAF 客逃主 + LPE | CVSS 7.5~9.3 |
 | [CVE-2026-64561 Zapscape](CVE-2026-64561%20Zapscape/README.md) | KVM/x86 shadow MMU：stale 检查与 quota reclaim 顺序错 → UAF 虚拟机逃逸 | CVSS 7.0 |
 
+## 2026-09 之后新增（Infinity Core 系列 + usb2shell）
+
+> 研究者在 2026 下半年公开的内核核心层 LPE，以及一个物理接触触发的栈越界写提权。这批的共同点是：**不在传统网络/BPF/user namespace 路径上**，而是核心子系统（Timer/Signal/MM/Futex/Scheduler）与使用 CDL 的 SCSI 栈。
+
+| 目录 | 漏洞 / 根因 | 严重度 |
+|------|------------|--------|
+| [CVE-2026-98260 Infinity Core Timer UAF](CVE-2026-98260%20Infinity%20Core%20Timer%20UAF/README.md) | POSIX CPU timer 与 `exec()` 交互 UAF → LPE + 容器逃逸 + Android root | CVSS 7.8 |
+| [CVE-2026-98256 Infinity Core Signal UAF](CVE-2026-98256%20Infinity%20Core%20Signal%20UAF/README.md) | `sigqueue` 与 `exec()` 竞争 UAF → LPE + 容器逃逸 | CVSS 7.8 |
+| [CVE-2026-89754 Infinity Core MM OOB Write](CVE-2026-89754%20Infinity%20Core%20MM%20OOB%20Write/README.md) | `mincore()` 页表遍历重试状态泄漏 → 越界写 cred → LPE | CVSS 7.8 |
+| [CVE-2026-80775 Infinity Core Futex UAF](CVE-2026-80775%20Infinity%20Core%20Futex%20UAF/README.md) | `FUTEX_PRIVATE_HASH` 引用计数竞争 UAF → 覆写 passwd 页缓存 LPE | CVSS 7.8 |
+| [CVE-2026-98385 Infinity Core Scheduler UAF](CVE-2026-98385%20Infinity%20Core%20Scheduler%20UAF/README.md) | 调度器缓存统计写旧 `mm_struct` → UAF → 覆写 newgrp 页缓存 LPE | CVSS 7.8 |
+| [CVE-2026-98232 usb2shell](CVE-2026-98232%20usb2shell/README.md) | SCSI CDL `scsi_cdl_enable()` MODE SENSE 长度未校验 → 栈泄露 + 单字节越界写 → 恶意 USB 插拔即 root | CVSS 8.4 |
+
+> Infinity Core 由 Hyunwoo Kim (@v4bel) 于 2026-10-16 公开；usb2shell 由 Drivesec 于 2026-11-30 公开。六者 PoC 均来自上游公开仓库，见各目录 README。
+
 ## 免责声明
 
 仅供**安全研究与授权测试**用途。请勿对未授权系统运行任何 PoC；始终遵循负责任的披露实践。
