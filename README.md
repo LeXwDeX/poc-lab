@@ -10,7 +10,7 @@
   <a href="https://github.com/Unclecheng-li/poc-lab/stargazers"><img src="https://img.shields.io/github/stars/Unclecheng-li/poc-lab?style=social" alt="Stars"></a>
   <a href="https://github.com/Unclecheng-li/poc-lab/forks"><img src="https://img.shields.io/github/forks/Unclecheng-li/poc-lab?style=social" alt="Forks"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/Unclecheng-li/poc-lab?color=blue" alt="License"></a>
-  <img src="https://img.shields.io/badge/PoCs-49-2ea44f" alt="PoCs">
+  <img src="https://img.shields.io/badge/PoCs-50-2ea44f" alt="PoCs">
   <img src="https://img.shields.io/badge/Linux%20Kernel-LPE%20Series-CC0000" alt="Linux Kernel LPE Series">
 </p>
 
@@ -40,7 +40,7 @@
 ```
 poc-lab/
 ├── DeepSeek Harness/            # DSH AI Agent 框架系列 (7)
-├── Linux Kernel/                # Linux 内核 (20)
+├── Linux Kernel/                # Linux 内核 (21)
 │   ├── 脏牛系 · 页缓存污染提权   # CopyFail / DirtyFrag / DirtyCBC / ...
 │   ├── 独立 LPE · 堆利用         # PinTheft / GhostLock / CIFSwitch / ...
 │   ├── KVM 虚拟化逃逸           # Januscape / Zapscape
@@ -64,7 +64,7 @@ poc-lab/
 | 分类 | 数量 | 内容 |
 |------|-----:|------|
 | [`DeepSeek Harness/`](./DeepSeek%20Harness/README.md) | 7 | DeepSeek Harness（AI Agent 框架）系列：配置加载 RCE / 只读沙箱泄露 / VM 沙箱逃逸 / 链式逃逸 RCE / Host 头未授权 RCE / macOS LPE / 未认证 RPC 本地提权（CVE-2026-82033） |
-| [`Linux Kernel/`](./Linux%20Kernel/README.md) | 20 | 脏牛系页缓存污染提权（CopyFail / Dirty Frag / DirtyCBC / DirtyDecrypt / Fragnesia / act_pedit）、独立 LPE / 堆利用（Slab Cross-Cache / PinTheft / GhostLock / CIFSwitch / SSH Keysign）、KVM 逃逸（Januscape / Zapscape）、2026-09 后新增（Infinity Core 六连 LPE / usb2shell） |
+| [`Linux Kernel/`](./Linux%20Kernel/README.md) | 21 | 脏牛系页缓存污染提权（CopyFail / Dirty Frag / DirtyCBC / DirtyDecrypt / Fragnesia / act_pedit / Dirty Wrap）、独立 LPE / 堆利用（Slab Cross-Cache / PinTheft / GhostLock / CIFSwitch / SSH Keysign）、KVM 逃逸（Januscape / Zapscape）、2026-09 后新增（Infinity Core 六连 LPE / usb2shell） |
 | [`Web Applications/`](./Web%20Applications/README.md) | 5 | cPanel2Shell / Nezha Monitoring / wp2shell（WordPress）/ php2shell（PHP 运行时）/ vBulletin2Shell |
 | [`Databases/`](./Databases/README.md) | 2 | Redis RESTORE RCE / Valkey RESP DoS |
 | [`Web Servers & Protocols/`](./Web%20Servers%20%26%20Protocols/README.md) | 8 | NGINX Rift / HTTP2 Bomb / NGINX2Root / Apache HTTP2 RCE / OpenSSH SSHole / 微软 IIS 三连（NemesIIS / IIS 访问绕过 / IIS2Bleed） |

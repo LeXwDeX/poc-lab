@@ -10,7 +10,7 @@
   <a href="https://github.com/Unclecheng-li/poc-lab/stargazers"><img src="https://img.shields.io/github/stars/Unclecheng-li/poc-lab?style=social" alt="Stars"></a>
   <a href="https://github.com/Unclecheng-li/poc-lab/forks"><img src="https://img.shields.io/github/forks/Unclecheng-li/poc-lab?style=social" alt="Forks"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/Unclecheng-li/poc-lab?color=blue" alt="License"></a>
-  <img src="https://img.shields.io/badge/PoCs-49-2ea44f" alt="PoCs">
+  <img src="https://img.shields.io/badge/PoCs-50-2ea44f" alt="PoCs">
   <img src="https://img.shields.io/badge/Linux%20Kernel-LPE%20Series-CC0000" alt="Linux Kernel LPE Series">
 </p>
 
@@ -40,7 +40,7 @@ A PoC &amp; reproduction repository that groups high-severity vulnerabilities by
 ```
 poc-lab/
 ├── DeepSeek Harness/            # DSH AI agent framework series (7)
-├── Linux Kernel/                # Linux kernel (20)
+├── Linux Kernel/                # Linux kernel (21)
 │   ├── Dirty-style page-cache LPE # CopyFail / DirtyFrag / DirtyCBC / ...
 │   ├── Standalone LPE · heap     # PinTheft / GhostLock / CIFSwitch / ...
 │   ├── KVM virtualization escape # Januscape / Zapscape
@@ -64,7 +64,7 @@ poc-lab/
 | Category | Count | Contents |
 |----------|------:|----------|
 | [`DeepSeek Harness/`](./DeepSeek%20Harness/README.md) | 7 | DeepSeek Harness (AI agent framework): config-load RCE / read-only sandbox leak / VM sandbox escape / chained escape RCE / Host-header unauth RCE / macOS LPE / unauthenticated RPC local privesc (CVE-2026-82033) |
-| [`Linux Kernel/`](./Linux%20Kernel/README.md) | 20 | Dirty-style page-cache LPE (CopyFail / Dirty Frag / DirtyCBC / DirtyDecrypt / Fragnesia / act_pedit), standalone LPE / heap (Slab Cross-Cache / PinTheft / GhostLock / CIFSwitch / SSH Keysign), KVM escapes (Januscape / Zapscape), added after 2026-09 (Infinity Core six LPEs / usb2shell) |
+| [`Linux Kernel/`](./Linux%20Kernel/README.md) | 21 | Dirty-style page-cache LPE (CopyFail / Dirty Frag / DirtyCBC / DirtyDecrypt / Fragnesia / act_pedit / Dirty Wrap), standalone LPE / heap (Slab Cross-Cache / PinTheft / GhostLock / CIFSwitch / SSH Keysign), KVM escapes (Januscape / Zapscape), added after 2026-09 (Infinity Core six LPEs / usb2shell) |
 | [`Web Applications/`](./Web%20Applications/README.md) | 5 | cPanel2Shell / Nezha Monitoring / wp2shell (WordPress) / php2shell (PHP runtime) / vBulletin2Shell |
 | [`Databases/`](./Databases/README.md) | 2 | Redis RESTORE RCE / Valkey RESP DoS |
 | [`Web Servers & Protocols/`](./Web%20Servers%20%26%20Protocols/README.md) | 8 | NGINX Rift / HTTP2 Bomb / NGINX2Root / Apache HTTP2 RCE / OpenSSH SSHole / Microsoft IIS trio (NemesIIS / Access Bypass / IIS2Bleed) |

@@ -14,6 +14,7 @@
 | [CVE-2026-31635 DirtyDecrypt](CVE-2026-31635%20DirtyDecrypt/README.md) | rxrpc/rxgk：krb5enc 先解密后校验、无 COW（同 CVE-2026-31635，LPE 利用视角） | CVSS 7.5 |
 | [CVE-2026-46300 Fragnesia](CVE-2026-46300%20Fragnesia/README.md) | ESP-in-TCP：coalesce 原地解密 → 页缓存替换 LPE | 暂无 |
 | [CVE-2026-46331 act_pedit](CVE-2026-46331%20act_pedit/README.md) | net/sched：`tcf_pedit_act` COW 范围算错 → 页缓存污染 LPE | 无 CVSS |
+| [CVE-2026-145930 Dirty Wrap](CVE-2026-145930%20Dirty%20Wrap/README.md) | kTLS：sk_msg clone 游标未复位 → `send()` 绕环回写 splice 的只读页缓存 → LPE + 容器逃逸（纯内存，≥6.5 确定性） | CVSS 7.8 |
 
 ## ② 独立 LPE / 堆利用 / 逻辑提权
 
